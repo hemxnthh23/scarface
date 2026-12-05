@@ -1,0 +1,25 @@
+*{
+    margin-left: 60px;
+}
+h1,h3{
+    color: blueviolet;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    background-color: rgb(83, 142, 142);
+    font-size: x-large;
+    position: relative;
+
+}
+img{
+    position: relative;
+    left: 300px;
+    
+}
+img{
+    position: relative;
+    bottom: 363px;
+}
+
+
+
